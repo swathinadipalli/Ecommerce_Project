@@ -2,7 +2,7 @@
 # automatically, so the only manual step is supplying the database URL.
 services:
   - type: web
-    name: shophub
+    name: krisa
     runtime: docker
     dockerfilePath: ./Dockerfile
     plan: free
@@ -13,7 +13,7 @@ services:
       - key: JWT_SECRET
         generateValue: true        # Render generates a strong secret
       - key: ADMIN_EMAIL
-        value: admin@shophub.app
+        value: admin@krisa.app
       - key: ADMIN_PASSWORD
         sync: false                # set this yourself in the dashboard
       - key: DB_URL

@@ -1,4 +1,4 @@
-# ShopHub
+# KriSa
 
 An e-commerce storefront with a **Spring Boot 4 / PostgreSQL** backend and a **React 18 / Vite**
 frontend. It was converted from an earlier MERN version, which is still in this repository

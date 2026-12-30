@@ -1,4 +1,4 @@
-# ShopHub — React frontend
+# KriSa — React frontend
 
 React 18 + Vite + Tailwind CSS + React Router. No Redux: server state lives on the server,
 and the small amount of shared client state sits in three context providers.

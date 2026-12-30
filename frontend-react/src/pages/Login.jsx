@@ -80,7 +80,7 @@ export default function Login() {
       </div>
 
       <div className="panel mt-4 p-5 text-center text-sm">
-        <p className="text-ink-700">New to ShopHub?</p>
+        <p className="text-ink-700">New to KriSa?</p>
         <Link to="/register" className="btn-outline mt-2 w-full">
           Create an account
         </Link>

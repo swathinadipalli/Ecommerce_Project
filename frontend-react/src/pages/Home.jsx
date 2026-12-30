@@ -113,7 +113,7 @@ function Hero({ product, loading }) {
     <section className="overflow-hidden rounded-lg border border-ink-200 bg-white">
       <div className="grid lg:grid-cols-[1.15fr_1fr]">
         <div className="flex flex-col justify-center bg-ink-900 px-6 py-10 text-white sm:px-10">
-          <p className="text-xs font-bold uppercase tracking-[0.18em] text-accent-400">ShopHub</p>
+          <p className="text-xs font-bold uppercase tracking-[0.18em] text-accent-400">KriSa</p>
           <h1 className="mt-3 text-3xl font-bold leading-tight tracking-tight sm:text-4xl">
             Everyday essentials,<br />delivered without the fuss.
           </h1>

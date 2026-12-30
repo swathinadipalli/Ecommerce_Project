@@ -255,7 +255,7 @@ export default function ProductDetail() {
               <RotateCcw className="h-3.5 w-3.5 shrink-0" /> 30-day returns
             </li>
             <li className="flex items-center gap-2">
-              <Check className="h-3.5 w-3.5 shrink-0" /> Sold and dispatched by ShopHub
+              <Check className="h-3.5 w-3.5 shrink-0" /> Sold and dispatched by KriSa
             </li>
           </ul>
         </aside>

@@ -95,9 +95,9 @@ export default function Header() {
 
           <Link to="/" className="flex shrink-0 items-center gap-2">
             <span className="grid h-8 w-8 place-items-center rounded bg-accent-500 font-extrabold text-ink-900">
-              S
+              K
             </span>
-            <span className="hidden text-lg font-bold tracking-tight sm:block">ShopHub</span>
+            <span className="hidden text-lg font-bold tracking-tight sm:block">KriSa</span>
           </Link>
 
           {/* Deliver-to */}

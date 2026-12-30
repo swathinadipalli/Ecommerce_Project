@@ -63,7 +63,7 @@ export default function Footer() {
             </ul>
           </div>
           <div>
-            <p className="mb-3 font-semibold text-white">About ShopHub</p>
+            <p className="mb-3 font-semibold text-white">About KriSa</p>
             <p className="text-sm leading-relaxed">
               A demonstration storefront built with Spring Boot and React. Orders are real in the
               database, but payments are simulated and nothing is shipped.
@@ -72,7 +72,7 @@ export default function Footer() {
         </div>
 
         <div className="border-t border-white/10 py-4 text-center text-xs">
-          © {new Date().getFullYear()} ShopHub. Prices include tax where applicable.
+          © {new Date().getFullYear()} KriSa. Prices include tax where applicable.
         </div>
       </div>
     </footer>

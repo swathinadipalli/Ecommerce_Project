@@ -1,4 +1,4 @@
-# ShopHub — Java backend
+# KriSa — Java backend
 
 Spring Boot 4 (Java 21+), Spring Security with JWT, Spring Data JPA, PostgreSQL.
 
