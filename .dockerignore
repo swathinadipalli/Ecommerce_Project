@@ -1,0 +1,9 @@
+**/node_modules
+**/dist
+**/target
+**/.git
+**/uploads
+Backend/
+Frontend/
+*.log
+.DS_Store

@@ -32,6 +32,12 @@ public class SecurityConfig {
                 .requestMatchers(HttpMethod.OPTIONS, "/**").permitAll()
                 .requestMatchers("/api/auth/**", "/actuator/health", "/error").permitAll()
                 .requestMatchers(HttpMethod.GET, "/uploads/**").permitAll()
+                // The packaged React app and its assets are public; the API below is not.
+                .requestMatchers(HttpMethod.GET, "/", "/index.html", "/favicon.svg",
+                        "/assets/**", "/static/**").permitAll()
+                .requestMatchers(HttpMethod.GET, "/products/**", "/cart", "/checkout",
+                        "/orders/**", "/wishlist", "/account/**", "/login", "/register",
+                        "/help/**", "/admin/**").permitAll()
                 .requestMatchers(HttpMethod.GET, "/api/products/**").permitAll()
                 .requestMatchers("/api/admin/**").hasRole("ADMIN")
                 .anyRequest().authenticated())
@@ -45,7 +51,10 @@ public class SecurityConfig {
     @Bean
     CorsConfigurationSource corsConfigurationSource(@Value("${app.cors.origin}") String origin) {
         CorsConfiguration config = new CorsConfiguration();
-        config.setAllowedOrigins(List.of(origin));
+        // Accept the configured origin, and any localhost port in development.
+        // Vite falls back to 5174, 5175... when a port is taken, and a hard-coded
+        // single origin made Spring reject those with a confusing 403.
+        config.setAllowedOriginPatterns(List.of(origin, "http://localhost:*", "http://127.0.0.1:*"));
         config.setAllowedMethods(List.of("GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"));
         config.setAllowedHeaders(List.of("*"));
         UrlBasedCorsConfigurationSource source = new UrlBasedCorsConfigurationSource();

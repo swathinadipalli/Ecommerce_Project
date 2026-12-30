@@ -17,3 +17,6 @@ backend-java/uploads/
 .DS_Store
 .idea/
 .vscode/
+
+# React build output copied in during the Docker build
+backend-java/src/main/resources/static/

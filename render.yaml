@@ -1,0 +1,22 @@
+# Render blueprint. Importing this repo on Render picks these settings up
+# automatically, so the only manual step is supplying the database URL.
+services:
+  - type: web
+    name: shophub
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /actuator/health
+    envVars:
+      - key: PORT
+        value: 8080
+      - key: JWT_SECRET
+        generateValue: true        # Render generates a strong secret
+      - key: ADMIN_EMAIL
+        value: admin@shophub.app
+      - key: ADMIN_PASSWORD
+        sync: false                # set this yourself in the dashboard
+      - key: DB_URL
+        sync: false                # paste your PostgreSQL connection string
+      - key: UPLOAD_DIR
+        value: /app/uploads
